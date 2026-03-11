@@ -1,4 +1,5 @@
 import { BrowserRouter, Routes, Route, useLocation } from 'react-router-dom';
+import { SpeedInsights } from '@vercel/speed-insights/react';
 import { Home } from './pages/Home';
 import { FilmeDetail } from './pages/FilmeDetail';
 import { Post } from './pages/Post';
@@ -46,6 +47,7 @@ function Layout({ children }: { children: React.ReactNode }) {
         </div>
         <p>© {new Date().getFullYear()} Francisco Vidal</p>
       </footer>
+      <SpeedInsights />
     </div>
   );
 }
